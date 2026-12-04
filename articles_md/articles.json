@@ -1,5 +1,238 @@
 [
  {
+  "doi": "10.23919/IEN.2026.0023",
+  "title": "Impacts on batteries in wind–photovoltaic–battery hybrid systems from lightning strikes to wind turbines",
+  "authors": [
+   "Siyuan Shen",
+   "Yakun Liu",
+   "Donghuang Luo",
+   "Junjian Zhao",
+   "Wenyan Lei",
+   "Jinliang He"
+  ],
+  "keywords": [
+   "Wind turbine",
+   "Energy storage battery",
+   "Hybrid system",
+   "Lightning",
+   "Overvoltage",
+   "Surge current"
+  ],
+  "abstract": "Lightning strikes frequently occur on wind turbines in wind–photovoltaic (PV)–battery hybrid systems (WPBs), yet their impacts on the battery energy storage system (BESS) remain unexplored. A transient circuit model of an 18.5 MW WPB, incorporating wind turbines, PV arrays, BESS, and grounding systems, was developed to investigate lightning-induced disturbances. Simulations under representative positive (10/350 μs) and negative (1/200 μs) lightning strokes show that soil resistivity, grounding grid configuration, and the location of the struck wind turbine strongly affect the magnitude and distribution of surge currents and voltages. Higher soil resistivity produces sharper voltage peaks and increased fluctuations, while extending horizontal grounding conductors can reduce overvoltage but with diminishing returns beyond certain lengths. The interconnection of wind and PV grounding grids effectively suppresses transient voltages in directly struck subsystems. Due to inherently low-impedance characteristics, the BESS is subjected to the most severe transient responses, where lightning surge currents with microsecond-scale front durations impose peak amplitudes ranging from approximately 10 kA to over 20 kA on the energy storage cells, thereby underscoring their pronounced susceptibility to lightning-induced damage. These findings provide practical guidance for the operational reliability of WPBs under lightning conditions.",
+  "volume": "5",
+  "issue": "4",
+  "firstpage": "269",
+  "lastpage": "281",
+  "publication_date": "2026/12/20",
+  "online_date": "2026/12/2",
+  "pdf": "https://www.sciopen.com/local/article_pdf/10.23919/IEN.2026.0023.pdf",
+  "publisher": "清华大学出版社",
+  "issn": "2771-9197",
+  "type": "Article",
+  "year": 2026,
+  "url": "https://doi.org/10.23919/IEN.2026.0023",
+  "research_area": [
+   "Lightning Effects"
+  ]
+ },
+ {
+  "doi": "10.23919/IEN.2026.0027",
+  "title": "Addressing data scarcity in mid-term load forecasting via data augmented transfer learning",
+  "authors": [
+   "Shu Liu",
+   "Dalin Qin",
+   "Yi Wang"
+  ],
+  "keywords": [
+   "Mid-term load forecasting",
+   "Time series augmentation",
+   "Two-stage transfer learning"
+  ],
+  "abstract": "Mid-term load forecasting (MTLF) plays a crucial role in power system planning and operation. However, the low collection frequency of monthly data results in a data scarcity problem, which hinders the application of advanced deep learning models to achieve accurate forecasting. To address this challenge, we propose utilizing multiple regional data sources with data augmentation techniques to tackle data scarcity, complemented by a two-stage transfer learning strategy to enhance region specific forecasting. Specifically, we propose temporally aligned Mixup (TAMixup), a tailored data augmentation technique for time series forecasting that preserves temporal alignment while generating physically consistent synthetic samples. Our theoretical analysis demonstrates that TAMixup implicitly incorporates regularization effects that enhance the generalizability of the global modeling process. While global modeling captures universal patterns, it cannot fully capture region-specific load characteristics. Therefore, we propose a two-stage transfer learning approach that progressively adapts the global model to target regions. This staged approach effectively mitigates the risks of overfitting and catastrophic forgetting that typically occur when transferring knowledge to data-scarce domains. Comprehensive experiments on two real-world datasets, monthly electricity consumption in 26 European countries (EU dataset) and 21 cities in Guangdong Province, China (GD dataset), validate our approach’s effectiveness. The proposed framework can enhance arbitrary learning-based models under such a data-scarce scenario, achieving average mean absolute percentage error (MAPE) reductions of 12.5% on the EU dataset and 15.8% on the GD dataset compared with locally trained models.",
+  "volume": "5",
+  "issue": "4",
+  "firstpage": "282",
+  "lastpage": "296",
+  "publication_date": "2026/12/20",
+  "online_date": "2026/12/2",
+  "pdf": "https://www.sciopen.com/local/article_pdf/10.23919/IEN.2026.0027.pdf",
+  "publisher": "清华大学出版社",
+  "issn": "2771-9197",
+  "type": "Article",
+  "year": 2026,
+  "url": "https://doi.org/10.23919/IEN.2026.0027",
+  "research_area": [
+   "Smart Grids"
+  ]
+ },
+ {
+  "doi": "10.23919/IEN.2026.0026",
+  "title": "Lightweight distributional Q-learning for robust smart appliance scheduling",
+  "authors": [
+   "Nestor Pereira",
+   "Manel Martínez-Ramón"
+  ],
+  "keywords": [
+   "Energy management system",
+   "Demand response",
+   "Markov decision process",
+   "Q-learning",
+   "Distributional reinforcement learning",
+   "Forecast uncertainty",
+   "Robust scheduling",
+   "Smart appliances",
+   "Energy cost optimization"
+  ],
+  "abstract": "Home energy management systems often rely on deterministic optimization with strong perfect-foresight assumptions, or on computationally intensive reinforcement-learning architectures that are difficult to implement on low-cost embedded hardware. As a result, forecast uncertainty is often disregarded in practice, even when it can affect scheduling performance in small residential systems. In this work, we present a lightweight, event-driven energy management system for a single home that uses tabular distributional Q-learning to schedule two shiftable appliances, a dishwasher and a washing machine, under uncertain electricity prices. Because distributional Q-learning models the full return distribution, the controller can avoid high-risk scheduling decisions when forecasts are unreliable. The setup in this work focuses on a minimal but realistic scenario with no photovoltaic generation, no batteries, and no heating, ventilation, and air conditioning (HVAC), and it adapts distributional reinforcement learning to a tabular, event-driven setting compatible with embedded smart-home hardware. Across a 30-day evaluation under price forecasts of varying quality, tabular distributional Q-learning consistently outperforms standard Q-learning, delivering greater cost savings at comparable levels of user discomfort. Under moderate delay tolerance, its performance approaches that of an idealized benchmark assuming perfect price information. Overall, the results suggest that distributional value representations can enhance robustness to forecast error even in small, low-cost residential settings with only a few shiftable appliances.",
+  "volume": "5",
+  "issue": "4",
+  "firstpage": "297",
+  "lastpage": "314",
+  "publication_date": "2026/12/20",
+  "online_date": "2026/12/2",
+  "pdf": "https://www.sciopen.com/local/article_pdf/10.23919/IEN.2026.0026.pdf",
+  "publisher": "清华大学出版社",
+  "issn": "2771-9197",
+  "type": "Article",
+  "year": 2026,
+  "url": "https://doi.org/10.23919/IEN.2026.0026",
+  "research_area": [
+   "Smart Grids",
+   "Energy Systems Optimization"
+  ]
+ },
+ {
+  "doi": "10.23919/IEN.2026.0028",
+  "title": "UniQ-KAN: A unified KAN model for accurately predicting safety factor profiles across magnetic fusion devices",
+  "authors": [
+   "Hanyu Zhang",
+   "Yueqiang Liu",
+   "Zheng-Xiong Wang"
+  ],
+  "keywords": [
+   "Plasma equilibrium",
+   "Safety factor profile",
+   "Unified framework",
+   "Adaptive curve sampling module"
+  ],
+  "abstract": "Magnetic confinement fusion is considered a promising approach for achieving a sustainable and environmentally friendly energy source. In many magnetohydrodynamic stability studies on fusion devices, it is often desirable to fix the plasma equilibrium safety factor profile (the q-profile) while varying other plasma parameters. We develop UniQ-KAN, a unified Kolmogorov–Arnold network (KAN)-based framework with an adaptive curve sampling module, for accurate prediction of the equilibrium safety factor and current density (J) profiles in tokamak devices. UniQ-KAN is trained to learn the bi-directional mapping between the q-profile and the J-profile across numerical and experimental data while enforcing the Grad–Shafranov radial force-balance constraint. Extensive tests on simulated equilibria demonstrate accurate and robust predictions over a broad range of numerical parameters. Generalizability is further verified on 10 experimental data, with ablation studies confirming the rationality of the proposed design. Overall, UniQ-KAN provides stable and reusable q/J-profile prediction and may facilitate real-time equilibrium reconstruction and control in tokamak operations.",
+  "volume": "5",
+  "issue": "4",
+  "firstpage": "315",
+  "lastpage": "333",
+  "publication_date": "2026/12/20",
+  "online_date": "2026/12/2",
+  "pdf": "https://www.sciopen.com/local/article_pdf/10.23919/IEN.2026.0028.pdf",
+  "publisher": "清华大学出版社",
+  "issn": "2771-9197",
+  "type": "Article",
+  "year": 2026,
+  "url": "https://doi.org/10.23919/IEN.2026.0028",
+  "research_area": [
+   "Tokamak Dynamics"
+  ]
+ },
+ {
+  "doi": "10.23919/IEN.2026.0024",
+  "title": "Impact of cross-network transient disturbances on integrated energy system security: Cascading failures and data-driven evaluation",
+  "authors": [
+   "Minghao Zhang",
+   "Haotian Zhao",
+   "Hongbin Sun",
+   "Qinglai Guo"
+  ],
+  "keywords": [
+   "Cascading failures",
+   "Transient security assessment",
+   "Extended N−1 criterion"
+  ],
+  "abstract": "Combined heat and power systems (CHPSs) can enhance energy utilization efficiency and facilitate renewable integration but also introduce new security risks. This study targets overpressure caused by a water hammer during hydraulic transients in district heating networks (DHNs) and the cross-energy fault propagation triggered by valve operation factors insufficiently considered in prior work. We propose a security assessment approach for combined heat and power systems that represents a water hammer via a wave function formulation, avoiding the solution of complex partial differential equations (PDEs), and derive a simplified overpressure calculation tailored to heating networks. In single pipe, branched pipe, and looped pipe network topologies, the average relative error of the method proposed in this paper is only 2.36%, 2.94% and 2.86%, respectively; together these form a comprehensive assessment framework. Validation on a real system case demonstrates the approach’s accuracy and effectiveness in identifying water hammer-related risks, complementing conventional assessments and informing operation and retrofit strategies that explicitly account for water hammer, thereby mitigating the likelihood of supply incidents.",
+  "volume": "5",
+  "issue": "4",
+  "firstpage": "334",
+  "lastpage": "348",
+  "publication_date": "2026/12/20",
+  "online_date": "2026/12/2",
+  "pdf": "https://www.sciopen.com/local/article_pdf/10.23919/IEN.2026.0024.pdf",
+  "publisher": "清华大学出版社",
+  "issn": "2771-9197",
+  "type": "Article",
+  "year": 2026,
+  "url": "https://doi.org/10.23919/IEN.2026.0024",
+  "research_area": [
+   "Power System Stability"
+  ]
+ },
+ {
+  "doi": "10.23919/IEN.2026.0025",
+  "title": "Kalman filter and LQR-based synchronisation of DER inverters in weak grid",
+  "authors": [
+   "Phuoc Sang Nguyen",
+   "Ghavameddin Nourbakhsh",
+   "Gerard Ledwich"
+  ],
+  "keywords": [
+   "Angle estimation",
+   "Grid-following inverter",
+   "Linear quadratic regulator",
+   "Kalman filter",
+   "Weak grid"
+  ],
+  "abstract": "Grid-following (GFL) inverters are commonly used for integrating renewable energy sources into power grids. However, the dynamic performance of GFL models can be significantly impacted by phase-locked loop (PLL) in a weak grid, leading to instability due to inaccuracies in grid phase angle estimation. The proposed method in this work replaces the PLL with an advanced angle estimation based Kalman filter including a linear quadratic regulator (LQR) controller of the GFL. This method is robust in incorporating grid impedance terms as part of state space models in the Kalman filter approach to estimate instantaneous phase angle. The stability performance of the proposed approach is validated through eigenvalue analysis in a two-source case. Additionally, an LQR controller is employed to regulate capacitor voltage, inverter current, and current at the point of common coupling (PCC). The proposed controller surpasses existing approaches in terms of accuracy and distortion reduction under abrupt grid impedance increases. Moreover, line drop compensation is integrated into Kalman filter to enhance robustness of the inverter against external oscillation disturbances from a synchronous machine connected to the GFL via the PCC. The results demonstrate substantial improvement in oscillation damping across a range of frequencies compared with published research works.",
+  "volume": "5",
+  "issue": "4",
+  "firstpage": "349",
+  "lastpage": "358",
+  "publication_date": "2026/12/20",
+  "online_date": "2026/12/2",
+  "pdf": "https://www.sciopen.com/local/article_pdf/10.23919/IEN.2026.0025.pdf",
+  "publisher": "清华大学出版社",
+  "issn": "2771-9197",
+  "type": "Article",
+  "year": 2026,
+  "url": "https://doi.org/10.23919/IEN.2026.0025",
+  "research_area": [
+   "Grid Converter Control",
+   "Power System Stability"
+  ]
+ },
+ {
+  "doi": "10.23919/IEN.2026.0029",
+  "title": "Physics-guided multi-task learning framework for lithium-ion battery state of health prediction and knee point detection",
+  "authors": [
+   "Xiaowen Sun",
+   "Zhiyuan Wei",
+   "Binhui Liu",
+   "Yiduo Li",
+   "Changying Liu",
+   "Haiyan Lu"
+  ],
+  "keywords": [
+   "Lithium-ion battery",
+   "SOH",
+   "Knee point detection",
+   "Multi-task learning",
+   "Physics constraints",
+   "Attention mechanism"
+  ],
+  "abstract": "Lithium-ion batteries are core components of energy storage systems, and accurate state of health (SOH) prediction and knee point detection are critical for battery management systems. Existing single-task learning methods ignore the intrinsic correlation between the two tasks and lack physical law constraints. This paper proposes a physics-guided multi-task learning framework (PG-MTL) for collaborative optimization, with four innovations: Gaussian diffusion-based soft-label knee point detection, dual task-specific attention mechanisms, lightweight physics-constrained learning, and adaptive multi-objective loss functions. Experiments on the Severson dataset show that PG-MTL achieves an average SOH prediction RMSE of 0.52% (39.5% better than the best baseline), and the knee point detection absolute error is within −27 to 24 cycles for early warning. Ablation experiments verify each component’s effectiveness, with multi-task learning improving SOH prediction by 52.1% over single-task methods. The framework also reduces training time by 30.7% and model parameters by 39.1% compared to task-combined approaches, offering an efficient solution for battery health management with broad prospects in cloud and edge computing.",
+  "volume": "5",
+  "issue": "4",
+  "firstpage": "359",
+  "lastpage": "371",
+  "publication_date": "2026/12/20",
+  "online_date": "2026/12/2",
+  "pdf": "https://www.sciopen.com/local/article_pdf/10.23919/IEN.2026.0029.pdf",
+  "publisher": "清华大学出版社",
+  "issn": "2771-9197",
+  "type": "Article",
+  "year": 2026,
+  "url": "https://doi.org/10.23919/IEN.2026.0029",
+  "research_area": [
+   "Lithium-Ion Battery"
+  ]
+ },
+ {
   "doi": "10.23919/IEN.2026.0016",
   "title": "Modeling and performance analysis of a dielectric elastomer-based structure for flapping-wing applications",
   "authors": [
